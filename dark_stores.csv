@@ -1,0 +1,11 @@
+dark_store_id,city,store_area,dark_store_cluster,store_lat,store_lon,picker_capacity_per_hour,rider_capacity_per_hour,active
+MUM_DS_01,Mumbai,Andheri West,Mumbai_West,19.1364,72.8296,36,37,True
+MUM_DS_02,Mumbai,Bandra,Mumbai_West,19.06,72.836,51,45,True
+MUM_DS_03,Mumbai,Powai,Mumbai_Central,19.1176,72.906,48,41,True
+MUM_DS_04,Mumbai,Dadar,Mumbai_Central,19.0178,72.8478,44,41,True
+MUM_DS_05,Mumbai,Borivali,Mumbai_North,19.2307,72.8567,44,40,True
+BLR_DS_01,Bengaluru,Indiranagar,Bengaluru_East,12.9784,77.6408,53,42,True
+BLR_DS_02,Bengaluru,Koramangala,Bengaluru_South,12.9352,77.6245,36,37,True
+BLR_DS_03,Bengaluru,Whitefield,Bengaluru_East,12.9698,77.75,49,30,True
+BLR_DS_04,Bengaluru,HSR Layout,Bengaluru_South,12.9116,77.6474,39,43,True
+BLR_DS_05,Bengaluru,Malleshwaram,Bengaluru_North,13.0035,77.57,36,36,True
