@@ -61,7 +61,7 @@ def main():
     order_ts = dates + pd.to_timedelta(hour, unit="h") + pd.to_timedelta(
         rng.integers(0, 60, N_ORDERS), unit="m"
     )
-    weekend = np.asarray(pd.Series(order_ts).dt.dayofweek >= 5)
+    weekend = np.asarray(pd.Series(order_ts).dt.day_of_week >= 5)
 
     categories = np.array([
         "Dairy & Bakery", "Fruits & Vegetables", "Snacks",
